@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-11-30T03:45:26.383Z",
+  "completedAt": "2026-12-01T11:16:26.299Z",
   "queries": [
     "デジタル住民票",
     "デジタル村民",
@@ -10,8 +10,8 @@
     "地域ファン デジタル会員証"
   ],
   "days": 90,
-  "articles": 39,
-  "candidates": 9,
-  "firstSeenCandidates": 0,
+  "articles": 41,
+  "candidates": 10,
+  "firstSeenCandidates": 1,
   "failures": []
 }
