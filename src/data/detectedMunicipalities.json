@@ -1,5 +1,28 @@
 [
   {
+    "id": "楢葉-福島-デジタル住民票-c5abe19155",
+    "slug": "楢葉-福島-デジタル住民票-c5abe19155",
+    "prefecture": "福島県",
+    "municipality": "楢葉町",
+    "programName": "楢葉町ふるさと住民登録制度のご案内",
+    "type": "デジタル住民票",
+    "status": "要確認",
+    "officialUrl": "https://www.town.naraha.lg.jp/life/cat-2/post-26.html",
+    "sourceUrl": "https://www.town.naraha.lg.jp/life/cat-2/post-26.html",
+    "sourceTitle": "楢葉町ふるさと住民登録制度のご案内",
+    "sourceSnippet": "町外在住者を対象に楢葉町との関係を深めるふるさと住民登録制度。登録特典としてメールマガジン配信やデジタル住民票のプレゼントなどが提供される。",
+    "detectedAt": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "confidence": "low",
+    "riskFlags": [
+      "住民登録"
+    ],
+    "reviewStatus": "保留（検証未完了）",
+    "reviewNotes": "HTTP 404",
+    "linkValid": false,
+    "linkCheckedAt": "2026-12-09T03:56:37.530Z"
+  },
+  {
     "id": "境-茨城-デジタル住民票-fbb6a41168",
     "slug": "境-茨城-デジタル住民票-fbb6a41168",
     "prefecture": "茨城県",
@@ -18,7 +41,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "自治体公式ドメインを確認できません",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:53.195Z"
+    "linkCheckedAt": "2026-12-09T03:56:37.531Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-3b47fd41b2",
@@ -41,7 +64,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:53.882Z"
+    "linkCheckedAt": "2026-12-09T03:56:38.041Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-78872cc4f2",
@@ -64,7 +87,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:54.295Z"
+    "linkCheckedAt": "2026-12-09T03:56:38.534Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-59f66bf911",
@@ -87,7 +110,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:54.675Z"
+    "linkCheckedAt": "2026-12-09T03:56:39.033Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-c6d68b7ab5",
@@ -110,7 +133,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:55.060Z"
+    "linkCheckedAt": "2026-12-09T03:56:39.524Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-9c6b809afa",
@@ -133,7 +156,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:55.437Z"
+    "linkCheckedAt": "2026-12-09T03:56:40.029Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-2f9fa12261",
@@ -156,7 +179,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:55.819Z"
+    "linkCheckedAt": "2026-12-09T03:56:40.529Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-017a072788",
@@ -179,7 +202,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:56.196Z"
+    "linkCheckedAt": "2026-12-09T03:56:41.016Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-b42847cf8b",
@@ -202,7 +225,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:56.580Z"
+    "linkCheckedAt": "2026-12-09T03:56:41.517Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-d2d083ad0b",
@@ -225,7 +248,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:56.962Z"
+    "linkCheckedAt": "2026-12-09T03:56:42.006Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-d6d638169c",
@@ -248,7 +271,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:57.342Z"
+    "linkCheckedAt": "2026-12-09T03:56:42.503Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-5bf46fb891",
@@ -271,7 +294,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:57.715Z"
+    "linkCheckedAt": "2026-12-09T03:56:43.002Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-1d5ceaba28",
@@ -294,7 +317,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:58.091Z"
+    "linkCheckedAt": "2026-12-09T03:56:43.496Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-43ed9af78e",
@@ -317,7 +340,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:58.466Z"
+    "linkCheckedAt": "2026-12-09T03:56:43.987Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-6c10bd4b49",
@@ -340,7 +363,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:58.843Z"
+    "linkCheckedAt": "2026-12-09T03:56:44.484Z"
   },
   {
     "id": "楢葉-福島-デジタル住民票-8c735d83e2",
@@ -363,7 +386,7 @@
     "reviewStatus": "保留（検証未完了）",
     "reviewNotes": "HTTP 404",
     "linkValid": false,
-    "linkCheckedAt": "2026-12-08T06:16:59.225Z"
+    "linkCheckedAt": "2026-12-09T03:56:44.982Z"
   },
   {
     "id": "和歌山那智勝浦-和歌山-デジタル住民nft-2026-11-11",
@@ -384,7 +407,7 @@
     "reviewStatus": "掲載済み（重複）",
     "reviewNotes": "同じ自治体は掲載済みです。確認済みの公式URLへ統一しました。",
     "originalSourceUrl": "https://www.town.nachikatsuura.wakayama.jp/div/kikaku/html/R6M2250611.html",
-    "linkCheckedAt": "2026-12-08T06:17:00.353Z",
+    "linkCheckedAt": "2026-12-09T03:56:46.043Z",
     "linkValid": true,
     "publishedSlug": "nachikatsuura-wakayama"
   },
@@ -407,7 +430,7 @@
     "reviewStatus": "掲載済み（重複）",
     "reviewNotes": "同じ自治体は掲載済みです。確認済みの公式URLへ統一しました。",
     "originalSourceUrl": "https://www.city.habikino.lg.jp/soshiki/toshimiryoku/miryoku/osirase/14440.html",
-    "linkCheckedAt": "2026-12-08T06:17:02.413Z",
+    "linkCheckedAt": "2026-12-09T03:56:47.779Z",
     "linkValid": true,
     "publishedSlug": "habikino-osaka"
   },
@@ -430,7 +453,7 @@
     "reviewStatus": "掲載済み（重複）",
     "reviewNotes": "同じ自治体は掲載済みです。確認済みの公式URLへ統一しました。",
     "originalSourceUrl": "https://www.town.nishikawa.yamagata.jp/soshiki/3/1933.html",
-    "linkCheckedAt": "2026-12-08T06:17:02.909Z",
+    "linkCheckedAt": "2026-12-09T03:56:49.885Z",
     "linkValid": true,
     "publishedSlug": "nishikawa-yamagata"
   },
@@ -453,7 +476,7 @@
     "reviewStatus": "掲載済み（重複）",
     "reviewNotes": "同じ自治体は掲載済みです。確認済みの公式URLへ統一しました。",
     "linkValid": true,
-    "linkCheckedAt": "2026-12-08T06:17:03.470Z",
+    "linkCheckedAt": "2026-12-09T03:56:50.503Z",
     "originalSourceUrl": "https://www.city.sosa.lg.jp/page/page004599.html",
     "publishedSlug": "sosa-chiba"
   },
@@ -476,7 +499,7 @@
     "reviewStatus": "掲載済み（重複）",
     "reviewNotes": "同じ自治体は掲載済みです。確認済みの公式URLへ統一しました。",
     "linkValid": true,
-    "linkCheckedAt": "2026-12-08T06:17:04.677Z",
+    "linkCheckedAt": "2026-12-09T03:56:51.685Z",
     "originalSourceUrl": "https://www.town.ibaraki-yachiyo.lg.jp/page/page006093.html",
     "publishedSlug": "yachiyo-ibaraki"
   },
@@ -499,7 +522,7 @@
     "reviewStatus": "掲載済み（重複）",
     "reviewNotes": "同じ自治体は掲載済みです。確認済みの公式URLへ統一しました。",
     "originalSourceUrl": "https://www.f-portal.pref.fukushima.lg.jp/services/digital-civic-card",
-    "linkCheckedAt": "2026-12-08T06:17:05.193Z",
+    "linkCheckedAt": "2026-12-09T03:56:52.154Z",
     "linkValid": true,
     "publishedSlug": "bandai-fukushima"
   }
