@@ -1,5 +1,5 @@
 {
-  "completedAt": "2026-12-30T03:04:48.154Z",
+  "completedAt": "2026-12-31T03:08:46.726Z",
   "queries": [
     "デジタル住民票",
     "デジタル村民",
@@ -10,37 +10,8 @@
     "地域ファン デジタル会員証"
   ],
   "days": 90,
-  "articles": 0,
+  "articles": 71,
   "candidates": 13,
   "firstSeenCandidates": 0,
-  "failures": [
-    {
-      "keyword": "デジタル住民票",
-      "error": "HTTP 503"
-    },
-    {
-      "keyword": "デジタル村民",
-      "error": "HTTP 503"
-    },
-    {
-      "keyword": "デジタル市民",
-      "error": "HTTP 503"
-    },
-    {
-      "keyword": "自治体 NFT 住民",
-      "error": "HTTP 503"
-    },
-    {
-      "keyword": "ふるさと住民登録 デジタル",
-      "error": "HTTP 503"
-    },
-    {
-      "keyword": "デジタル住民証",
-      "error": "HTTP 503"
-    },
-    {
-      "keyword": "地域ファン デジタル会員証",
-      "error": "HTTP 503"
-    }
-  ]
+  "failures": []
 }
